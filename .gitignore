@@ -3,8 +3,6 @@ __pycache__/
 .venv/
 .ipynb_checkpoints/
 .env
-/data/*.csv
-/data/split/
 /m1_results/*
 !/m1_results/m1_config.json
 /m2_results/*
