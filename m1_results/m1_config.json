@@ -1,0 +1,18 @@
+{
+  "weighted_rating": {
+    "m": 24,
+    "C": 3.5290569088329953
+  },
+  "selection_metric": "P@10",
+  "bias": {
+    "reg_user": 10.0,
+    "reg_movie": 10.0,
+    "n_iter": 10
+  },
+  "train_rows": 65561,
+  "val_rows": 15111,
+  "split_sha256": {
+    "train": "aa5eac4d268a00603c4f63595b033920c4932099fc9aade5bfb32aad04da6b97",
+    "val": "9aabe6f3147e99af8c00dfd985306fb630ee10f0cd1c4c31c73e49fdd15354f7"
+  }
+}

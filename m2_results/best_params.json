@@ -1,0 +1,16 @@
+{
+  "CF": {
+    "k": 200,
+    "min_ratings": 1,
+    "min_common": 3,
+    "feedback": "positive",
+    "shrinkage": 2.0
+  },
+  "SVD": {
+    "factors": 40,
+    "lr": 0.01,
+    "reg": 0.05,
+    "epochs": 20,
+    "seed": 42
+  }
+}
